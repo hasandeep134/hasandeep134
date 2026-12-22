@@ -52,6 +52,8 @@
 - 3 role-based dashboards: citizen, worker, admin
 - Live 4-step request tracker and admin-approved worker withdrawals
 
+<a href="https://github.com/hasandeep134/ecovault"><img src="https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github" alt="Code" /></a>
+
 ### 🧠 RAG Document Q&A Chatbot
 `Python` `LangChain` `HuggingFace` `FAISS`
 - Semantic search over documents with context-grounded answers
@@ -62,9 +64,14 @@
 - Dashboards for players, organizers and admins
 - AI-powered identity verification at registration
 
+<a href="https://github.com/hasandeep134/PulsePoint"><img src="https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github" alt="Code" /></a>
+
 ### ✋ AI Gesture Volume Control
-`Python` `OpenCV`
+`Python` `OpenCV` `MediaPipe`
+- Tracks 21 hand landmarks
 - Real-time webcam hand gestures to control Windows volume
+
+<a href="https://github.com/hasandeep134/AI-Gesture-Volume-Control"><img src="https://img.shields.io/badge/View_Code-181717?style=flat-square&logo=github" alt="Code" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:1e0b36,50:7c3aed,100:1e0b36" width="100%" alt="" />
 
