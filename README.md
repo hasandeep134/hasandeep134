@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:1e0b36,100:7c3aed&text=HASANDEEP%20SINGH&fontSize=60&fontColor=ffffff&desc=Software%20Engineer%20%C2%B7%20Full%20Stack%20%C2%B7%20AI%2FML&descSize=20&descAlignY=72" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&color=7c3aed&center=true&vCenter=true&width=600&lines=Building+full-stack+apps+with+Node.js;Exploring+RAG%2C+LLMs+and+AI+Agents;Turning+ideas+into+working+projects" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&color=7c3aed&center=true&vCenter=true&width=600&lines=President%2C+University+Placement+Committee;Building+full-stack+apps+with+Node.js;Exploring+RAG%2C+LLMs+and+AI+Agents;Turning+ideas+into+working+projects" />
 
 <br/>
 
@@ -16,6 +16,14 @@
 
 </div>
 
+<div align="center">
+
+| 👑 President | 🎯 Round 1 Qualified | 🚀 4 Projects | 🧠 OpenAI Academy |
+|:---:|:---:|:---:|:---:|
+| University Placement Committee | Adobe · HPCL | Full Stack · AI · CV | 3 AI courses |
+
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:1e0b36,50:7c3aed,100:1e0b36" width="100%" alt="" />
 
 ## 👨‍💻 About Me
@@ -24,7 +32,7 @@
 
 - 🎓 B.Tech CSE (2023–2027), GZSCCET Bathinda · CGPA 7.91
 - 🚀 4 projects across full stack, GenAI and computer vision
-- 🤝 Member, University Placement Committee
+- 🤝 President, University Placement Committee
 - 🎯 **Open to SDE / Full Stack / ML Intern roles**
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:1e0b36,50:7c3aed,100:1e0b36" width="100%" alt="" />
@@ -84,7 +92,7 @@
 - 🎯 **HPCL:** Qualified Round 1
 - 💻 **DSA in C++:** practising with Striver's DSA sheet
 - 🧠 **OpenAI Academy:** Applied AI & Agents, Applied AI Foundations, AI Foundations
-- 🤝 **Member, University Placement Committee** (LinkedIn & Internship Program): supported peer outreach and internship coordination
+- 🤝 **President, University Placement Committee** (LinkedIn & Internship Program): led peer outreach and internship coordination
 - 🚀 **Delivered 4 independent full-stack / AI projects**, from database design to UI
 - 📜 **Training (2023 – Present):** Full Stack Web Development, Machine Learning, DSA, C/C++, Python at Bangalore Computer Education & Logiclab Coding Academy
 
